@@ -1,25 +1,15 @@
-<!-- ### Hi there 👋 -->
-<!--
-**3401797899/3401797899** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![白 · Bai，天津海河夜景](./tianjin.svg)
 
-Here are some ideas to get you started:
+## 你好，我是白 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+在天津大学，最近关注 AI 应用和 API 服务。也喜欢做些小工具，把校园网登录、课程信息查询和网站发布这些日常操作变简单。
 
-### ⭐️ &nbsp;Github Star
+[个人博客](https://www.imbai.xin/)　·　[邮件联系](mailto:3401797899@qq.com)　·　[全部公开仓库](https://github.com/3401797899?tab=repositories)
 
-<img width="500px"  alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=3401797899&count_private=true&show_icons=true"/>
+### 公开项目
 
-### 🤝🏻 &nbsp;Connect with Me
-<a href="mailto:3401797899@qq.com"><img alt="Email" src="https://img.shields.io/badge/3401797899@qq.com-blue?style=flat-square&logo=gmail"></a>
-
-### 🛳 &nbsp;Your ticket ID for this visit
-<img src="https://profile-counter.glitch.me/3401797899/count.svg" />
+| 项目 | 用途 | 技术 |
+| --- | --- | --- |
+| [itstudio-web-publish](https://github.com/3401797899/itstudio-web-publish) | 通过反向代理和 Cloudflare Tunnel 发布网站 | Vue |
+| [luci-app-ouc-auth](https://github.com/3401797899/luci-app-ouc-auth) | 在 OpenWrt 路由器上完成中国海洋大学校园网认证 | Shell |
+| [BlackBoard-helper](https://github.com/3401797899/BlackBoard-helper) | 为中国海洋大学的海大云学堂提供辅助工具 | Python |
