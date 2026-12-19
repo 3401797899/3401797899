@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="314" viewBox="0 0 820 314" fill="none">
+  <title>Bai · codebai.cn</title>
+  <defs>
+    <clipPath id="window-clip">
+      <rect x="0.5" y="0.5" width="819" height="313" rx="12"/>
+    </clipPath>
+    <linearGradient id="matrix-grad" x1="36" y1="108" x2="214" y2="174" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#79c0ff"/>
+      <stop offset="55%" stop-color="#93d5ff"/>
+      <stop offset="100%" stop-color="#7ee787"/>
+    </linearGradient>
+    <radialGradient id="left-glow" cx="125" cy="142" r="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+    }
+    .title { font-size: 12px; fill: #919ba8; }
+    .status { font-size: 11px; fill: #919ba8; }
+    .prompt { font-size: 13px; }
+    .heading { font-size: 14px; font-weight: 700; fill: #e6edf3; }
+    .key { font-size: 12.5px; font-weight: 600; fill: #79c0ff; }
+    .val { font-size: 12.5px; }
+    .muted { font-size: 12.5px; fill: #677282; }
+    .sub { font-size: 12px; fill: #919ba8; }
+    .quote { font-size: 11.5px; fill: #919ba8; opacity: 0.85; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.15; }
+    }
+    .cursor { animation: blink 1.3s infinite; }
+  </style>
+
+  <g clip-path="url(#window-clip)">
+    <!-- Window base -->
+    <rect width="820" height="314" fill="#11161f"/>
+
+    <!-- Subtle ambient glow behind BAI matrix -->
+    <circle cx="125" cy="142" r="118" fill="url(#left-glow)"/>
+
+    <!-- Title bar -->
+    <rect width="820" height="38" fill="#161c27"/>
+    <line x1="0" y1="38" x2="820" y2="38" stroke="#212938" stroke-width="1"/>
+
+    <!-- Window traffic lights -->
+    <circle cx="22" cy="19" r="5" fill="#ff5f56" opacity="0.88"/>
+    <circle cx="39" cy="19" r="5" fill="#ffbd2e" opacity="0.88"/>
+    <circle cx="56" cy="19" r="5" fill="#27c93f" opacity="0.88"/>
+
+    <!-- Title bar center & right -->
+    <text x="410" y="23" text-anchor="middle" class="mono title">bai@codebai.cn — zsh</text>
+    <circle cx="728" cy="19" r="3.5" fill="#3fb950"/>
+    <text x="739" y="23" class="mono status">TJU · CN</text>
+
+    <!-- Command prompt line (single-line tspans prevent whitespace drift & cursor overlap) -->
+    <text x="36" y="70" class="mono prompt"><tspan fill="#7ee787" font-weight="700">➜</tspan><tspan fill="#79c0ff" dx="10" font-weight="600">~</tspan><tspan fill="#e6edf3" dx="12">fastfetch</tspan><tspan fill="#919ba8" dx="8">--profile bai</tspan><tspan fill="#79c0ff" dx="5" class="cursor">▋</tspan></text>
+
+    <!-- Left panel: Dot-matrix BAI monogram -->
+    <g fill="#1f2736">
+      <rect x="78" y="108" width="10" height="10" rx="2.5"/><rect x="92" y="108" width="10" height="10" rx="2.5"/><rect x="106" y="108" width="10" height="10" rx="2.5"/><rect x="148" y="108" width="10" height="10" rx="2.5"/><rect x="162" y="108" width="10" height="10" rx="2.5"/><rect x="50" y="122" width="10" height="10" rx="2.5"/><rect x="64" y="122" width="10" height="10" rx="2.5"/><rect x="92" y="122" width="10" height="10" rx="2.5"/><rect x="120" y="122" width="10" height="10" rx="2.5"/><rect x="134" y="122" width="10" height="10" rx="2.5"/><rect x="162" y="122" width="10" height="10" rx="2.5"/><rect x="176" y="122" width="10" height="10" rx="2.5"/><rect x="204" y="122" width="10" height="10" rx="2.5"/><rect x="78" y="136" width="10" height="10" rx="2.5"/><rect x="92" y="136" width="10" height="10" rx="2.5"/><rect x="162" y="136" width="10" height="10" rx="2.5"/><rect x="176" y="136" width="10" height="10" rx="2.5"/><rect x="204" y="136" width="10" height="10" rx="2.5"/><rect x="50" y="150" width="10" height="10" rx="2.5"/><rect x="64" y="150" width="10" height="10" rx="2.5"/><rect x="92" y="150" width="10" height="10" rx="2.5"/><rect x="120" y="150" width="10" height="10" rx="2.5"/><rect x="134" y="150" width="10" height="10" rx="2.5"/><rect x="162" y="150" width="10" height="10" rx="2.5"/><rect x="176" y="150" width="10" height="10" rx="2.5"/><rect x="204" y="150" width="10" height="10" rx="2.5"/><rect x="78" y="164" width="10" height="10" rx="2.5"/><rect x="92" y="164" width="10" height="10" rx="2.5"/><rect x="120" y="164" width="10" height="10" rx="2.5"/><rect x="134" y="164" width="10" height="10" rx="2.5"/><rect x="162" y="164" width="10" height="10" rx="2.5"/>
+    </g>
+    <g fill="url(#matrix-grad)">
+      <rect x="36" y="108" width="10" height="10" rx="2.5"/><rect x="50" y="108" width="10" height="10" rx="2.5"/><rect x="64" y="108" width="10" height="10" rx="2.5"/><rect x="120" y="108" width="10" height="10" rx="2.5"/><rect x="134" y="108" width="10" height="10" rx="2.5"/><rect x="176" y="108" width="10" height="10" rx="2.5"/><rect x="190" y="108" width="10" height="10" rx="2.5"/><rect x="204" y="108" width="10" height="10" rx="2.5"/><rect x="36" y="122" width="10" height="10" rx="2.5"/><rect x="78" y="122" width="10" height="10" rx="2.5"/><rect x="106" y="122" width="10" height="10" rx="2.5"/><rect x="148" y="122" width="10" height="10" rx="2.5"/><rect x="190" y="122" width="10" height="10" rx="2.5"/><rect x="36" y="136" width="10" height="10" rx="2.5"/><rect x="50" y="136" width="10" height="10" rx="2.5"/><rect x="64" y="136" width="10" height="10" rx="2.5"/><rect x="106" y="136" width="10" height="10" rx="2.5"/><rect x="120" y="136" width="10" height="10" rx="2.5"/><rect x="134" y="136" width="10" height="10" rx="2.5"/><rect x="148" y="136" width="10" height="10" rx="2.5"/><rect x="190" y="136" width="10" height="10" rx="2.5"/><rect x="36" y="150" width="10" height="10" rx="2.5"/><rect x="78" y="150" width="10" height="10" rx="2.5"/><rect x="106" y="150" width="10" height="10" rx="2.5"/><rect x="148" y="150" width="10" height="10" rx="2.5"/><rect x="190" y="150" width="10" height="10" rx="2.5"/><rect x="36" y="164" width="10" height="10" rx="2.5"/><rect x="50" y="164" width="10" height="10" rx="2.5"/><rect x="64" y="164" width="10" height="10" rx="2.5"/><rect x="106" y="164" width="10" height="10" rx="2.5"/><rect x="148" y="164" width="10" height="10" rx="2.5"/><rect x="176" y="164" width="10" height="10" rx="2.5"/><rect x="190" y="164" width="10" height="10" rx="2.5"/><rect x="204" y="164" width="10" height="10" rx="2.5"/>
+    </g>
+
+    <!-- Left panel metadata -->
+    <text x="36" y="203" class="sans" font-size="14" font-weight="600" fill="#e6edf3">白</text>
+    <text x="56" y="203" class="mono sub">/ Bai · Earth NPC</text>
+    <text x="36" y="224" class="sans" font-size="12" fill="#919ba8">记录成长，记录生活</text>
+
+    <!-- Classic terminal color swatches -->
+    <g>
+      <rect x="36" y="246" width="17" height="7" rx="3" fill="#262d38"/><rect x="59" y="246" width="17" height="7" rx="3" fill="#f85149"/><rect x="82" y="246" width="17" height="7" rx="3" fill="#3fb950"/><rect x="105" y="246" width="17" height="7" rx="3" fill="#d29922"/><rect x="128" y="246" width="17" height="7" rx="3" fill="#58a6ff"/><rect x="151" y="246" width="17" height="7" rx="3" fill="#bc8cff"/><rect x="174" y="246" width="17" height="7" rx="3" fill="#39c5cf"/><rect x="197" y="246" width="17" height="7" rx="3" fill="#b1bac4"/>
+    </g>
+
+    <!-- Vertical divider -->
+    <line x1="246" y1="96" x2="246" y2="258" stroke="#212938" stroke-width="1"/>
+
+    <!-- Right panel header -->
+    <text x="278" y="105" class="mono heading"><tspan fill="#7ee787">bai</tspan><tspan fill="#677282">@</tspan><tspan fill="#79c0ff">codebai.cn</tspan></text>
+    <line x1="278" y1="114" x2="784" y2="114" stroke="#212938" stroke-width="1"/>
+
+    <!-- Right panel key-value rows -->
+    <text x="278" y="134" class="mono key">Host</text>
+    <text x="336" y="134" class="mono muted">:</text>
+    <text x="352" y="134" class="mono val" fill="#e6edf3">Tianjin University (TJU) · ex-OUC</text>
+    <text x="278" y="158" class="mono key">Role</text>
+    <text x="336" y="158" class="mono muted">:</text>
+    <text x="352" y="158" class="mono val" fill="#e6edf3">Network Tinkerer · Earth NPC</text>
+    <text x="278" y="182" class="mono key">Infra</text>
+    <text x="336" y="182" class="mono muted">:</text>
+    <text x="352" y="182" class="mono val" fill="#e6edf3">OpenWrt · Cloudflare Tunnel · fnOS / PVE</text>
+    <text x="278" y="206" class="mono key">Focus</text>
+    <text x="336" y="206" class="mono muted">:</text>
+    <text x="352" y="206" class="mono val" fill="#e6edf3">Web Reverse · Self-Hosting · Scripting</text>
+    <text x="278" y="230" class="mono key">Stack</text>
+    <text x="336" y="230" class="mono muted">:</text>
+    <text x="352" y="230" class="mono val" fill="#e6edf3">Python · Django · Vue · Flutter · Shell</text>
+    <text x="278" y="254" class="mono key">Blog</text>
+    <text x="336" y="254" class="mono muted">:</text>
+    <text x="352" y="254" class="mono val" fill="#7ee787">codebai.cn  (Hugo + PaperMod)</text>
+
+    <!-- Bottom subtle footer bar -->
+    <line x1="0" y1="278" x2="820" y2="278" stroke="#212938" stroke-width="1"/>
+    <text x="36" y="299" class="sans quote">// 人生没有所谓正确的选择，只有努力让自己的选择变得正确</text>
+    <text x="784" y="299" text-anchor="end" class="mono" font-size="11" fill="#677282">UTF-8 · LF · zsh</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="819" height="313" rx="12" stroke="#283244" stroke-width="1"/>
+</svg>
